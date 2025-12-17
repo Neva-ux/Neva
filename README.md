@@ -48,4 +48,3 @@ _(Daftar ini akan terus bertambah seiring dengan perkembangan kemampuan saya.)_
 
 Repositori ini dilisensikan di bawah Lisensi [MPL-2.0](https://opensource.org/
 licenses/MPL-2.0).
-
